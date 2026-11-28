@@ -2,6 +2,11 @@
 
 A lightweight command-line scraper designed to batch-download SFW and NSFW anime images and media from 4chan and 8chan threads and boards.
 
+<img width="1920" height="1280" alt="Logo" src="https://github.com/user-attachments/assets/fe0b0813-1cca-41ad-ab9a-00fd287b2189" />
+
+> [!WARNING]
+> NSFW images are supported. Not recommended for minors. Some features are only suited for users who are 18+ years of age!
+
 ## Features
 
 * Multi-Platform Support: Scrapes threads and catalogs from both 4chan and 8chan.
@@ -13,7 +18,7 @@ A lightweight command-line scraper designed to batch-download SFW and NSFW anime
 
 ## Prerequisites
 
-* Linux� system
+* Linux® system
 * Your brain
 * Basic compilation and installation libraries for C (eg. CMake)
 
